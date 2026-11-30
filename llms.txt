@@ -1,32 +1,28 @@
 # ClipBell
 
-> Never miss a new video on anything you follow.
+> ClipBell is building an AI video production studio. The public website explains the planned workflows; video generation is not publicly available.
 
-ClipBell is a browser extension for Chrome, Edge and Brave that searches the web once or twice a day for new videos on topics you follow. Priority topics are checked twice daily. Made in India by Tanishkha, a GST-registered business in Kanyakumari, Tamil Nadu. No account is needed. Topics, results and history stay only in your browser on your computer; ClipBell never sees, collects or sells them. ClipBell only links to videos on third-party sites.
+## Product and guides
 
-Free: up to 3 topics, silent alerts and one PIN. Free shows the newest 20 videos per topic. Monthly Pro: ₹99 + GST / month in India, or $2.99/month outside India. Yearly Pro: ₹990 + GST / year in India, or $29.90/year outside India (2 months free: 10 months' price). Lifetime Pro: ₹2,999 + GST in India, or $69 outside India, as a one-time payment. Founder lifetime, limited to the first 1,000 users. Indian buyers pay 18% GST on top. No GST outside India. Pro includes unlimited topics, full history, the master PIN and personal topics, popup and daily digest alerts, all filters and related videos. The store listing and checkout are not live yet; do not treat purchases as open. The contact form prepares an email draft and does not submit it.
-
-Primary domain: https://clipbell.com. Additional domain: https://clipbell.app. Support: support@clipbell.com. Full page content: https://clipbell.com/llms-full.txt.
-
-## Docs
-
-- [Home](https://clipbell.com/): Never miss new videos on topics you follow. ClipBell brings tidy video alerts to Chrome, Edge and Brave. Free for 3 topics. No account. Markdown: https://clipbell.com/index.md
-- [Features](https://clipbell.com/features/): Explore ClipBell alerts, grouped video results, quality filters, folders, PIN locks and personalisation. Follow videos with less clutter. Markdown: https://clipbell.com/features/index.md
-- [How it works](https://clipbell.com/how-it-works/): Add a topic, choose your alerts and let ClipBell find new videos once or twice daily. A simple setup guide for Chrome, Edge and Brave. Markdown: https://clipbell.com/how-it-works/index.md
-- [Pricing](https://clipbell.com/pricing/): Start free with 3 topics. Pro is ₹99 + GST/month in India or $2.99/month elsewhere, with yearly and founder lifetime plans. Markdown: https://clipbell.com/pricing/index.md
-- [Use cases](https://clipbell.com/use-cases/): Track new movie trailers, celebrity interviews, cricket highlights, tech launches and podcasts with private topic-based ClipBell alerts. Markdown: https://clipbell.com/use-cases/index.md
-- [Contact](https://clipbell.com/contact/): Contact ClipBell at support@clipbell.com for product help, Pro, refunds or privacy questions. Made in India by Tanishkha. Markdown: https://clipbell.com/contact/index.md
-- [FAQs](https://clipbell.com/faq/): Get clear answers about ClipBell video alerts, supported browsers, private topics, PINs, pricing, cancellation and refunds. Markdown: https://clipbell.com/faq/index.md
-
-## Policies
-
-- [Privacy policy](https://clipbell.com/privacy/): Learn how ClipBell keeps your topics, results and history on your computer, and how support, licence checks and payments are handled. Markdown: https://clipbell.com/privacy/index.md
-- [Terms of service](https://clipbell.com/terms/): Read ClipBell's terms for lawful use, third-party video links, Pro subscriptions, cancellation, warranties and consumer rights. Markdown: https://clipbell.com/terms/index.md
-- [Refunds & cancellation](https://clipbell.com/refund-policy/): Cancel ClipBell Pro any time. Read the 7-day first-purchase and 14-day lifetime refund windows, renewal rules and refund process. Markdown: https://clipbell.com/refund-policy/index.md
-
-## Optional
-
-- [About](https://clipbell.com/about/): Meet ClipBell, the private video tracker made in India by Tanishkha. A simpler way to follow new videos, without repeat results or an account. Markdown: https://clipbell.com/about/index.md
-- [Blog](https://clipbell.com/blog/): Explore five ClipBell guide ideas for movie trailer alerts, celebrity interviews, cricket highlights, private video tracking and tech launches. Markdown: https://clipbell.com/blog/index.md
-- [Website search](https://clipbell.com/search/): Search the ClipBell website for features, pricing, setup help, privacy, PIN questions, refunds and support. Markdown: https://clipbell.com/search/index.md
-- [Full ClipBell content](https://clipbell.com/llms-full.txt): The full copy of all website pages in one Markdown reference.
+- [Concept to video](https://clipbell.com/concept-to-video/): Start with a question, a few keywords or a detailed concept. Set the audience, length and depth separately before reviewing the direction.
+- [AI video generator](https://clipbell.com/ai-video-generator/): Bring scripting, visual direction, narration and delivery into one workflow, with a review of the plan and another of the preview.
+- [Mascot animation](https://clipbell.com/mascot-animation/): Use an illustration as the starting point for simple movement. Full-body animation needs suitable artwork or a rig; one flat image does not provide every viewing angle.
+- [Logo animation](https://clipbell.com/logo-animation/): Plan reveals, entrances and holds around the original artwork. Keep the spelling, proportions and key colors intact.
+- [Brand intro generator](https://clipbell.com/brand-intro-generator/): Plan a short, repeatable opening whose timing fits the rest of the video. Use the logo only where it helps.
+- [Brand outro generator](https://clipbell.com/brand-outro-generator/): Choose what should remain on screen: a brand mark, URL, contact detail or call to action. Verify each before including it.
+- [Educational video generator](https://clipbell.com/educational-video-generator/): Set topic, depth, prior knowledge and language independently. A short example and a quick check often teach more than a dense summary.
+- [School learning videos](https://clipbell.com/school-learning-videos/): Start with what the class already knows. Choose age, language and subject depth independently, then review diagrams and narration for the class.
+- [AI explainer video generator](https://clipbell.com/ai-explainer-video-generator/): Start with one question and a worked example. The scene plan should show how the answer unfolds instead of repeating the narration as text.
+- [AI advertisement generator](https://clipbell.com/ai-advertisement-generator/): Set the audience, channel and action first. Keep claims, prices and offers tied to evidence you are allowed to use.
+- [Website to marketing videos](https://clipbell.com/website-to-marketing-videos/): Review source-backed facts from a public business website you are authorized to use. Plan distinct videos instead of repeating one script.
+- [Brand Studio](https://clipbell.com/brand-studio/): Keep a separate profile for each brand. Choose subtle, explicit or no branding per project, and preserve natural colors in products, people and educational visuals.
+- [Video production workflows](https://clipbell.com/features/): Explore the first workflows we’re building for creators, educators and businesses.
+- [Video use cases](https://clipbell.com/use-cases/): Use ClipBell to plan a single idea, a school lesson or a business video collection. Choose the starting point that matches the job.
+- [Education and animated lessons](https://clipbell.com/education/): Start with one learning goal. Make the explanation fit the learner, then check the facts, examples and pacing before using it.
+- [Business video production](https://clipbell.com/business/): Plan product ads, branded explainers and website-led video collections with source-backed product facts and an approval process.
+- [How ClipBell works](https://clipbell.com/how-it-works/): Review the production plan first, then review the preview before approving the final MP4. See the two approval checkpoints in the proposed ClipBell workflow.
+- [Video planning guides](https://clipbell.com/learn/): Practical starting points for storyboards, short animated lessons and mascot motion.
+- [Pricing](https://clipbell.com/pricing/): ClipBell Studio pricing has not been announced. The planned workflow shows estimated production cost before approval.
+- [Early access](https://clipbell.com/early-access/): ClipBell Studio is in development. Contact the ClipBell team to ask about early access.
+- [About ClipBell](https://clipbell.com/about/): ClipBell is an AI video production studio in development for creators, educators and businesses.
+- [Frequently asked questions](https://clipbell.com/faq/): Find answers about ClipBell Studio, its planned workflow and its current availability.
