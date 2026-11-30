@@ -26,3 +26,27 @@
 - [Early access](https://clipbell.com/early-access/): ClipBell Studio is in development. Contact the ClipBell team to ask about early access.
 - [About ClipBell](https://clipbell.com/about/): ClipBell is an AI video production studio in development for creators, educators and businesses.
 - [Frequently asked questions](https://clipbell.com/faq/): Find answers about ClipBell Studio, its planned workflow and its current availability.
+
+## Learning library
+
+- [Video production glossary](https://clipbell.com/glossary/): definitions and worked examples.
+- [How to turn an idea into a video](https://clipbell.com/learn/turn-idea-into-video/): Plan a video from a rough idea: define an audience, draft a three-beat storyboard, and time a short script before producing it.
+- [How to write a video script](https://clipbell.com/learn/write-video-script/): Write a two-column video script that pairs each visual action with narration and leaves enough time to read the screen.
+- [How to choose the right video duration](https://clipbell.com/learn/video-duration/): Choose video length by timing narration, visual actions, reading holds and transitions. Learn when to use a fixed duration or let the content set it.
+- [How to animate a mascot from one image](https://clipbell.com/learn/animate-a-mascot/): Prepare transparent mascot art, select a gesture and review identity, movement and lip timing before sharing the result.
+- [Single-image animation vs a character rig](https://clipbell.com/learn/mascot-image-vs-rig/): Compare the setup and control needed for a one-image mascot greeting, a repeatable walk cycle and a multi-angle performance.
+- [How to animate a logo without changing it](https://clipbell.com/learn/animate-a-logo/): Use a simple logo reveal while preserving brand spelling, spacing, proportions and colors.
+- [How to plan a branded video intro and outro](https://clipbell.com/learn/brand-intro-outro/): Plan a short opening and a readable closing card, with examples for the logo, title and call to action.
+- [How to plan a website-to-video campaign](https://clipbell.com/learn/website-to-video-campaign/): Plan three different marketing videos from authorized website pages, with a source log, distinct briefs, and two approval checkpoints.
+- [How to write a 15-second product ad script](https://clipbell.com/learn/product-ad-script/): Build an ad around one verified product benefit, a visual demonstration and a readable call to action.
+- [How to create an animated lesson](https://clipbell.com/learn/create-animated-lessons/): Teach one school topic through a learning objective, a visual demonstration and one quick check for understanding.
+- [Equivalent fractions explained with rectangles](https://clipbell.com/education/equivalent-fractions/): Use two equal-sized rectangles to explain why one half equals two fourths, then check a common misconception.
+- [Video aspect ratios: 16:9, 9:16 and 1:1](https://clipbell.com/learn/video-aspect-ratios/): Choose wide, vertical or square framing before filming or animating. Use common pixel sizes and a safe layout check.
+- [Video captions vs transcripts: what to provide](https://clipbell.com/learn/video-captions-and-transcripts/): Learn the difference between timed captions and a readable transcript, and review both against the final video.
+
+## Glossary terms
+
+- [What is a storyboard?](https://clipbell.com/glossary/storyboard/): A storyboard is a visual plan arranged in scene order. See what to put in each panel and how it differs from a script or shot list.
+- [What is lip sync in animation?](https://clipbell.com/glossary/lip-sync/): Lip sync aligns visible mouth shapes with speech. Learn what visemes are and how to check speech animation in an export.
+- [What is video aspect ratio?](https://clipbell.com/glossary/aspect-ratio/): Aspect ratio expresses the shape of a video frame as width to height. Learn to distinguish it from pixel resolution.
+- [What is an MP4 video file?](https://clipbell.com/glossary/mp4/): Understand what the MP4 container holds, how codecs differ from the file extension, and what to verify before delivery.

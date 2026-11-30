@@ -1,28 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://clipbell.com/</loc></url>
+  <url><loc>https://clipbell.com/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://clipbell.com/about/</loc></url>
-  <url><loc>https://clipbell.com/ai-advertisement-generator/</loc></url>
-  <url><loc>https://clipbell.com/ai-explainer-video-generator/</loc></url>
-  <url><loc>https://clipbell.com/ai-video-generator/</loc></url>
-  <url><loc>https://clipbell.com/brand-intro-generator/</loc></url>
-  <url><loc>https://clipbell.com/brand-outro-generator/</loc></url>
-  <url><loc>https://clipbell.com/brand-studio/</loc></url>
-  <url><loc>https://clipbell.com/business/</loc></url>
-  <url><loc>https://clipbell.com/concept-to-video/</loc></url>
+  <url><loc>https://clipbell.com/ai-advertisement-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/ai-explainer-video-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/ai-video-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/brand-intro-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/brand-outro-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/brand-studio/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/business/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/concept-to-video/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://clipbell.com/contact/</loc></url>
-  <url><loc>https://clipbell.com/early-access/</loc></url>
-  <url><loc>https://clipbell.com/education/</loc></url>
-  <url><loc>https://clipbell.com/educational-video-generator/</loc></url>
-  <url><loc>https://clipbell.com/faq/</loc></url>
+  <url><loc>https://clipbell.com/early-access/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/education/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/education/equivalent-fractions/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/educational-video-generator/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/faq/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://clipbell.com/features/</loc></url>
-  <url><loc>https://clipbell.com/how-it-works/</loc></url>
-  <url><loc>https://clipbell.com/learn/</loc></url>
-  <url><loc>https://clipbell.com/logo-animation/</loc></url>
-  <url><loc>https://clipbell.com/mascot-animation/</loc></url>
+  <url><loc>https://clipbell.com/glossary/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/glossary/aspect-ratio/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/glossary/lip-sync/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/glossary/mp4/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/glossary/storyboard/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/how-it-works/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/animate-a-logo/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/animate-a-mascot/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/brand-intro-outro/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/create-animated-lessons/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/mascot-image-vs-rig/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/product-ad-script/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/turn-idea-into-video/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/video-aspect-ratios/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/video-captions-and-transcripts/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/video-duration/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/website-to-video-campaign/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/learn/write-video-script/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/logo-animation/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://clipbell.com/mascot-animation/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://clipbell.com/pricing/</loc></url>
   <url><loc>https://clipbell.com/privacy/</loc></url>
-  <url><loc>https://clipbell.com/school-learning-videos/</loc></url>
+  <url><loc>https://clipbell.com/school-learning-videos/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://clipbell.com/use-cases/</loc></url>
-  <url><loc>https://clipbell.com/website-to-marketing-videos/</loc></url>
+  <url><loc>https://clipbell.com/website-to-marketing-videos/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>
